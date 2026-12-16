@@ -1,4 +1,5 @@
-<div align="center">👋 Hi, I'm SRABON
+# Hi, I'm SRABON
+<div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00B4D8&center=true&vCenter=true&width=700&lines=C%2C%20C%2B%2B%20%7C%20Python%20%7C%20JavaScript;Web%20Development%20%7C%20AI%20Prompt%20Engineering;Always%20Learning%20%7C%20Always%20Building" alt="Typing SVG" />
 
 </div>
